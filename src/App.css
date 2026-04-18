@@ -4,6 +4,8 @@
     align-items: center;
     height: 100vh;
     background-color: #2f3147ff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    gap: 10px;
 }
 
 .tarjeta{
